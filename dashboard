@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abre a Porta | Sistema de Gestão</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #fafafa; color: #18181b; }
+        .gradient-text { background: linear-gradient(to right, #2563eb, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .glass-modal { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(16px); border: 1px solid rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="w-full bg-white border-b border-zinc-200 fixed top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-600">ABREAPORTA<span class="text-zinc-300">.com.br</span></div>
+            <button onclick="toggleModal('modalLogin')" class="text-sm font-bold text-zinc-500 hover:text-blue-600 transition-colors uppercase tracking-widest">
+                🔒 Acesso Restrito
+            </button>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 px-6 text-center max-w-4xl mx-auto mt-10">
+        <h1 class="text-5xl md:text-7xl font-black tracking-tighter leading-tight mb-6">
+            A solução definitiva para <br><span class="gradient-text">gerenciar o seu negócio.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-zinc-500 mb-10 font-light">
+            Automatize processos, tenha o controle total na palma da sua mão e ofereça a melhor experiência para os seus clientes com o Abre a Porta.
+        </p>
+        <div class="flex justify-center gap-4">
+            <button class="bg-blue-600 text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all active:scale-95">
+                Conheça o Sistema
+            </button>
+        </div>
+    </header>
+
+    <section class="bg-zinc-900 text-white py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-black uppercase tracking-tighter mb-4">Como podemos te ajudar?</h2>
+                <p class="text-zinc-400">Um ecossistema completo pensado para facilitar a sua rotina.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700/50">
+                    <div class="w-12 h-12 bg-blue-500/20 text-blue-400 rounded-xl flex items-center justify-center text-2xl mb-6">📊</div>
+                    <h3 class="text-xl font-bold mb-3">Dashboard Inteligente</h3>
+                    <p class="text-zinc-400 text-sm mb-6">Acompanhe relatórios, métricas e o desempenho do seu negócio em tempo real.</p>
+                    <div class="w-full h-40 bg-zinc-800 rounded-xl border border-dashed border-zinc-600 flex items-center justify-center">
+                        <span class="text-xs text-zinc-500 font-bold uppercase tracking-widest">IMAGEM DO SISTEMA 1</span>
+                    </div>
+                </div>
+
+                <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700/50">
+                    <div class="w-12 h-12 bg-cyan-500/20 text-cyan-400 rounded-xl flex items-center justify-center text-2xl mb-6">⚡</div>
+                    <h3 class="text-xl font-bold mb-3">Automação Rápida</h3>
+                    <p class="text-zinc-400 text-sm mb-6">Reduza o trabalho manual. O sistema faz o trabalho pesado para você focar no que importa.</p>
+                    <div class="w-full h-40 bg-zinc-800 rounded-xl border border-dashed border-zinc-600 flex items-center justify-center">
+                        <span class="text-xs text-zinc-500 font-bold uppercase tracking-widest">IMAGEM DO SISTEMA 2</span>
+                    </div>
+                </div>
+
+                <div class="bg-zinc-800/50 p-8 rounded-3xl border border-zinc-700/50">
+                    <div class="w-12 h-12 bg-purple-500/20 text-purple-400 rounded-xl flex items-center justify-center text-2xl mb-6">📱</div>
+                    <h3 class="text-xl font-bold mb-3">Acesso de Qualquer Lugar</h3>
+                    <p class="text-zinc-400 text-sm mb-6">Totalmente responsivo. Gerencie sua operação do computador, tablet ou celular.</p>
+                    <div class="w-full h-40 bg-zinc-800 rounded-xl border border-dashed border-zinc-600 flex items-center justify-center">
+                        <span class="text-xs text-zinc-500 font-bold uppercase tracking-widest">IMAGEM DO SISTEMA 3</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-zinc-500 text-center py-10 text-xs font-bold uppercase tracking-widest">
+        &copy; 2026 Abre a Porta. Todos os direitos reservados.
+    </footer>
+
+    <div id="modalLogin" class="hidden fixed inset-0 z-[1000] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="glass-modal w-full max-w-sm p-8 rounded-3xl shadow-2xl relative">
+            <button onclick="toggleModal('modalLogin')" class="absolute top-4 right-5 text-zinc-400 hover:text-black font-bold text-xl">&times;</button>
+            
+            <div class="text-center mb-8">
+                <div class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 text-white text-2xl shadow-lg shadow-blue-600/30">
+                    🔒
+                </div>
+                <h2 class="text-2xl font-black tracking-tighter text-black">Acesso Master</h2>
+                <p class="text-xs text-zinc-500 font-bold uppercase tracking-widest mt-1">Insira suas credenciais</p>
+            </div>
+
+            <form onsubmit="fazerLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-[10px] font-bold uppercase text-zinc-500 mb-1 ml-1">Usuário</label>
+                    <input type="text" id="masterUser" required class="w-full bg-zinc-100 border border-zinc-300 p-4 rounded-xl text-black font-bold outline-none focus:border-blue-500 transition-colors">
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold uppercase text-zinc-500 mb-1 ml-1">Senha</label>
+                    <input type="password" id="masterPass" required class="w-full bg-zinc-100 border border-zinc-300 p-4 rounded-xl text-black font-bold outline-none focus:border-blue-500 transition-colors">
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white font-black py-4 rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all active:scale-95 mt-4">
+                    Entrar no Sistema
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Função para abrir/fechar o Modal de Login
+        function toggleModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal.classList.contains('hidden')) {
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+            }
+        }
+
+        // Função provisória de Login
+        function fazerLogin(event) {
+            event.preventDefault();
+            const user = document.getElementById('masterUser').value;
+            const pass = document.getElementById('masterPass').value;
+            
+            // Simulação simples de bloqueio (apenas para estruturação visual)
+            if(user === "admin" && pass === "123") {
+                alert("Login bem-sucedido! Redirecionando para a Dashboard...");
+                // Aqui no futuro colocaremos o: window.location.href = "dashboard.html";
+            } else {
+                alert("Usuário ou senha incorretos.");
+            }
+        }
+    </script>
+</body>
+</html>
